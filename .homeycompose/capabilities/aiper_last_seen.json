@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Last update",
+    "fr": "Dernière mise à jour",
+    "de": "Letzte Aktualisierung",
+    "nl": "Laatste update"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/time.svg"
+}

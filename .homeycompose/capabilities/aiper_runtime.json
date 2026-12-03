@@ -1,0 +1,21 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Run time",
+    "fr": "Temps de marche",
+    "de": "Laufzeit",
+    "nl": "Looptijd"
+  },
+  "units": {
+    "en": "min",
+    "fr": "min",
+    "de": "min",
+    "nl": "min"
+  },
+  "decimals": 0,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/time.svg"
+}

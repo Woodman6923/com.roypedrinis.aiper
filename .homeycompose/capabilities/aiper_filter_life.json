@@ -1,0 +1,23 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Filter life",
+    "fr": "Vie du filtre",
+    "de": "Filterlebensdauer",
+    "nl": "Levensduur filter"
+  },
+  "units": {
+    "en": "%",
+    "fr": "%",
+    "de": "%",
+    "nl": "%"
+  },
+  "decimals": 0,
+  "min": 0,
+  "max": 100,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/filter.svg"
+}

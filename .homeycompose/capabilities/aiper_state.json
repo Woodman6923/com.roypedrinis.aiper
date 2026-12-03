@@ -1,0 +1,87 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Status",
+    "fr": "État",
+    "de": "Status",
+    "nl": "Status"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/state.svg",
+  "values": [
+    {
+      "id": "idle",
+      "title": {
+        "en": "Idle",
+        "fr": "Au repos",
+        "de": "Bereit",
+        "nl": "Inactief"
+      }
+    },
+    {
+      "id": "cleaning",
+      "title": {
+        "en": "Cleaning",
+        "fr": "Nettoyage",
+        "de": "Reinigung",
+        "nl": "Reinigen"
+      }
+    },
+    {
+      "id": "returning",
+      "title": {
+        "en": "Returning",
+        "fr": "Retour",
+        "de": "Kehrt zurück",
+        "nl": "Keert terug"
+      }
+    },
+    {
+      "id": "charging",
+      "title": {
+        "en": "Charging",
+        "fr": "En charge",
+        "de": "Lädt",
+        "nl": "Aan het laden"
+      }
+    },
+    {
+      "id": "charged",
+      "title": {
+        "en": "Charged",
+        "fr": "Chargé",
+        "de": "Geladen",
+        "nl": "Opgeladen"
+      }
+    },
+    {
+      "id": "error",
+      "title": {
+        "en": "Error / stopped",
+        "fr": "Erreur / arrêt",
+        "de": "Fehler / gestoppt",
+        "nl": "Fout / gestopt"
+      }
+    },
+    {
+      "id": "sleeping",
+      "title": {
+        "en": "Sleeping",
+        "fr": "En veille",
+        "de": "Ruhemodus",
+        "nl": "Slaapstand"
+      }
+    },
+    {
+      "id": "unknown",
+      "title": {
+        "en": "Unknown",
+        "fr": "Inconnu",
+        "de": "Unbekannt",
+        "nl": "Onbekend"
+      }
+    }
+  ]
+}

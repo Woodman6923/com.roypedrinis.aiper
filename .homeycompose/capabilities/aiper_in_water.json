@@ -1,0 +1,26 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "In water",
+    "fr": "Dans l’eau",
+    "de": "Im Wasser",
+    "nl": "In het water"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "In the water",
+    "fr": "Mis à l’eau",
+    "de": "Im Wasser",
+    "nl": "In het water"
+  },
+  "insightsTitleFalse": {
+    "en": "Out of the water",
+    "fr": "Sorti de l’eau",
+    "de": "Aus dem Wasser",
+    "nl": "Uit het water"
+  },
+  "icon": "/assets/capabilities/water.svg"
+}

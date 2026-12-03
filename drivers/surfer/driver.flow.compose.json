@@ -1,0 +1,178 @@
+{
+  "triggers": [
+    {
+      "id": "surfer_state_changed",
+      "title": {
+        "en": "Status changed",
+        "fr": "L’état a changé",
+        "de": "Der Status hat sich geändert",
+        "nl": "De status is gewijzigd"
+      },
+      "tokens": [
+        {
+          "name": "state",
+          "type": "string",
+          "title": {
+            "en": "Status",
+            "fr": "État",
+            "de": "Status",
+            "nl": "Status"
+          },
+          "example": {
+            "en": "Cleaning",
+            "fr": "Nettoyage",
+            "de": "Reinigung",
+            "nl": "Reinigen"
+          }
+        }
+      ],
+      "hint": {
+        "en": "Status as reported by the device: idle, cleaning, returning, charging…",
+        "fr": "État transmis par l’appareil : au repos, nettoyage, retour, en charge…",
+        "de": "Vom Gerät gemeldeter Status: bereit, Reinigung, kehrt zurück, lädt …",
+        "nl": "Status zoals gemeld door het apparaat: inactief, reinigen, keert terug, aan het laden…"
+      }
+    },
+    {
+      "id": "surfer_cleaning_started",
+      "title": {
+        "en": "Cleaning started",
+        "fr": "Le nettoyage a démarré",
+        "de": "Die Reinigung hat begonnen",
+        "nl": "De reiniging is gestart"
+      }
+    },
+    {
+      "id": "surfer_cleaning_finished",
+      "title": {
+        "en": "Cleaning finished",
+        "fr": "Le nettoyage est terminé",
+        "de": "Die Reinigung ist beendet",
+        "nl": "De reiniging is klaar"
+      }
+    },
+    {
+      "id": "surfer_warning",
+      "title": {
+        "en": "A warning was raised",
+        "fr": "Une alerte est apparue",
+        "de": "Eine Warnung ist aufgetreten",
+        "nl": "Er is een waarschuwing gegeven"
+      },
+      "tokens": [
+        {
+          "name": "warning",
+          "type": "string",
+          "title": {
+            "en": "Warning",
+            "fr": "Alerte",
+            "de": "Warnung",
+            "nl": "Waarschuwing"
+          },
+          "example": {
+            "en": "Stuck",
+            "fr": "Bloqué",
+            "de": "Festgefahren",
+            "nl": "Vastgelopen"
+          }
+        },
+        {
+          "name": "code",
+          "type": "number",
+          "title": {
+            "en": "Code",
+            "fr": "Code",
+            "de": "Code",
+            "nl": "Code"
+          },
+          "example": 1
+        }
+      ]
+    },
+    {
+      "id": "surfer_went_online",
+      "title": {
+        "en": "Came online",
+        "fr": "Est passé en ligne",
+        "de": "Ist online gegangen",
+        "nl": "Is online gekomen"
+      }
+    },
+    {
+      "id": "surfer_went_offline",
+      "title": {
+        "en": "Went offline",
+        "fr": "Est passé hors ligne",
+        "de": "Ist offline gegangen",
+        "nl": "Is offline gegaan"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "surfer_is_cleaning",
+      "title": {
+        "en": "Is !{{|not}} cleaning",
+        "fr": "!{{Est|N’est pas}} en nettoyage",
+        "de": "Reinigt !{{|nicht}}",
+        "nl": "Is !{{|niet}} aan het reinigen"
+      }
+    },
+    {
+      "id": "surfer_is_online",
+      "title": {
+        "en": "Is !{{|not}} online",
+        "fr": "!{{Est|N’est pas}} en ligne",
+        "de": "Ist !{{|nicht}} online",
+        "nl": "Is !{{|niet}} online"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "surfer_start_cleaning",
+      "title": {
+        "en": "Start cleaning",
+        "fr": "Lancer le nettoyage",
+        "de": "Reinigung starten",
+        "nl": "Reiniging starten"
+      },
+      "hint": {
+        "en": "Experimental: enable “Experimental commands” in the device settings first. Not yet validated on every model.",
+        "fr": "Expérimental : activez d’abord « Commandes expérimentales » dans les réglages de l’appareil. Pas encore validé sur tous les modèles.",
+        "de": "Experimentell: Aktivieren Sie zuerst „Experimentelle Befehle“ in den Geräteeinstellungen. Noch nicht mit jedem Modell getestet.",
+        "nl": "Experimenteel: schakel eerst “Experimentele opdrachten” in bij de apparaatinstellingen. Nog niet op elk model getest."
+      }
+    },
+    {
+      "id": "surfer_stop_cleaning",
+      "title": {
+        "en": "Stop cleaning",
+        "fr": "Arrêter le nettoyage",
+        "de": "Reinigung stoppen",
+        "nl": "Reiniging stoppen"
+      },
+      "hint": {
+        "en": "Experimental: enable “Experimental commands” in the device settings first. Not yet validated on every model.",
+        "fr": "Expérimental : activez d’abord « Commandes expérimentales » dans les réglages de l’appareil. Pas encore validé sur tous les modèles.",
+        "de": "Experimentell: Aktivieren Sie zuerst „Experimentelle Befehle“ in den Geräteeinstellungen. Noch nicht mit jedem Modell getestet.",
+        "nl": "Experimenteel: schakel eerst “Experimentele opdrachten” in bij de apparaatinstellingen. Nog niet op elk model getest."
+      }
+    },
+    {
+      "id": "surfer_refresh",
+      "title": {
+        "en": "Refresh from the Aiper cloud",
+        "fr": "Actualiser depuis le cloud Aiper",
+        "de": "Aus der Aiper-Cloud aktualisieren",
+        "nl": "Vernieuwen vanuit de Aiper-cloud"
+      },
+      "hint": {
+        "en": "Reads the latest status from the Aiper cloud right away.",
+        "fr": "Relit immédiatement le dernier état depuis le cloud Aiper.",
+        "de": "Liest sofort den aktuellen Status aus der Aiper-Cloud.",
+        "nl": "Leest direct de laatste status uit de Aiper-cloud."
+      }
+    }
+  ]
+}

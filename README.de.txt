@@ -1,0 +1,3 @@
+Halten Sie Ihren Pool makellos sauber, ohne daran denken zu müssen. Diese App bringt Ihre Aiper Scuba Poolroboter und Surfer Solar-Skimmer in Homey: Verfolgen Sie Status, Akku, Warnungen und Wassertemperatur am selben Ort wie den Rest Ihres Zuhauses.
+
+Erstellen Sie Flows rund um die Poolpflege: Lassen Sie sich benachrichtigen, wenn die Reinigung beendet ist oder ein Roboter Aufmerksamkeit braucht, reagieren Sie auf einen schwachen Akku oder kombinieren Sie die vom Skimmer gemessene Wassertemperatur mit Ihrem Filterplan. Dies ist eine inoffizielle App, die die Aiper-Cloud mit Ihrem Aiper-Konto nutzt.

@@ -1,0 +1,23 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Brush life",
+    "fr": "Vie de la brosse",
+    "de": "Bürstenlebensdauer",
+    "nl": "Levensduur borstel"
+  },
+  "units": {
+    "en": "%",
+    "fr": "%",
+    "de": "%",
+    "nl": "%"
+  },
+  "decimals": 0,
+  "min": 0,
+  "max": 100,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "icon": "/assets/capabilities/brush.svg"
+}

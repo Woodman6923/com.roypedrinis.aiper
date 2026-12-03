@@ -1,0 +1,21 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Wi-Fi signal",
+    "fr": "Signal Wi-Fi",
+    "de": "WLAN-Signal",
+    "nl": "wifi-signaal"
+  },
+  "units": {
+    "en": "dBm",
+    "fr": "dBm",
+    "de": "dBm",
+    "nl": "dBm"
+  },
+  "decimals": 0,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": false,
+  "icon": "/assets/capabilities/wifi.svg"
+}

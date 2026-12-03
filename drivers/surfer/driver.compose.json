@@ -1,0 +1,195 @@
+{
+  "name": {
+    "en": "Surfer skimmer",
+    "fr": "Skimmer Surfer",
+    "de": "Surfer-Skimmer",
+    "nl": "Surfer-skimmer"
+  },
+  "class": "other",
+  "capabilities": [
+    "aiper_state",
+    "measure_battery",
+    "alarm_battery",
+    "measure_temperature",
+    "aiper_solar",
+    "alarm_generic",
+    "aiper_warning",
+    "aiper_runtime",
+    "aiper_online",
+    "aiper_wifi_rssi",
+    "aiper_last_seen"
+  ],
+  "capabilitiesOptions": {
+    "alarm_generic": {
+      "title": {
+        "en": "Warning active",
+        "fr": "Alerte active",
+        "de": "Warnung aktiv",
+        "nl": "Waarschuwing actief"
+      }
+    },
+    "measure_temperature": {
+      "title": {
+        "en": "Water temperature",
+        "fr": "Température de l’eau",
+        "de": "Wassertemperatur",
+        "nl": "Watertemperatuur"
+      }
+    }
+  },
+  "energy": {
+    "batteries": [
+      "INTERNAL"
+    ]
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "cloud"
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "title": {
+          "en": "Sign in to your Aiper account",
+          "fr": "Connectez-vous à votre compte Aiper",
+          "de": "Melden Sie sich bei Ihrem Aiper-Konto an",
+          "nl": "Meld je aan bij je Aiper-account"
+        },
+        "usernameLabel": {
+          "en": "E-mail",
+          "fr": "E-mail",
+          "de": "E-Mail",
+          "nl": "E-mail"
+        },
+        "usernamePlaceholder": {
+          "en": "you@example.com",
+          "fr": "vous@exemple.fr",
+          "de": "sie@beispiel.de",
+          "nl": "jij@voorbeeld.nl"
+        },
+        "passwordLabel": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        },
+        "passwordPlaceholder": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        }
+      }
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "repair": [
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "title": {
+          "en": "Sign in to your Aiper account",
+          "fr": "Connectez-vous à votre compte Aiper",
+          "de": "Melden Sie sich bei Ihrem Aiper-Konto an",
+          "nl": "Meld je aan bij je Aiper-account"
+        },
+        "usernameLabel": {
+          "en": "E-mail",
+          "fr": "E-mail",
+          "de": "E-Mail",
+          "nl": "E-mail"
+        },
+        "usernamePlaceholder": {
+          "en": "you@example.com",
+          "fr": "vous@exemple.fr",
+          "de": "sie@beispiel.de",
+          "nl": "jij@voorbeeld.nl"
+        },
+        "passwordLabel": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        },
+        "passwordPlaceholder": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        }
+      }
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Commands",
+        "fr": "Commandes",
+        "de": "Befehle",
+        "nl": "Opdrachten"
+      },
+      "children": [
+        {
+          "id": "experimental",
+          "type": "checkbox",
+          "value": false,
+          "label": {
+            "en": "Enable experimental commands",
+            "fr": "Activer les commandes expérimentales",
+            "de": "Experimentelle Befehle aktivieren",
+            "nl": "Experimentele opdrachten inschakelen"
+          },
+          "hint": {
+            "en": "Start/stop cleaning (and mode for Scuba) through the unofficial Aiper cloud protocol. Not yet validated on this model.",
+            "fr": "Lancer / arrêter le nettoyage (et le mode pour le Scuba) via le protocole cloud non officiel d’Aiper. Pas encore validé sur ce modèle.",
+            "de": "Reinigung starten/stoppen (und Modus beim Scuba) über das inoffizielle Aiper-Cloud-Protokoll. Mit diesem Modell noch nicht getestet.",
+            "nl": "Reiniging starten/stoppen (en modus voor de Scuba) via het niet-officiële Aiper-cloudprotocol. Nog niet getest op dit model."
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": {
+        "en": "Information",
+        "fr": "Informations",
+        "de": "Informationen",
+        "nl": "Informatie"
+      },
+      "children": [
+        {
+          "id": "firmware",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Firmware",
+            "fr": "Micrologiciel",
+            "de": "Firmware",
+            "nl": "Firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

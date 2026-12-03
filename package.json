@@ -1,0 +1,14 @@
+{
+  "name": "com.roypedrinis.aiper",
+  "version": "0.1.5",
+  "description": "Unofficial Homey app for Aiper pool robots and skimmers",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test/parse.test.js"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0"
+  },
+  "license": "MIT",
+  "private": true
+}

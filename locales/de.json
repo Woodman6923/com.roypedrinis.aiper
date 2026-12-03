@@ -1,0 +1,25 @@
+{
+  "states": {
+    "idle": "Bereit",
+    "cleaning": "Reinigung",
+    "returning": "Kehrt zurück",
+    "charging": "Lädt",
+    "charged": "Geladen",
+    "error": "Fehler / gestoppt",
+    "sleeping": "Ruhemodus",
+    "unknown": "Unbekannt"
+  },
+  "no_warning": "Keine",
+  "warning_code": "Code",
+  "mode": "Modus",
+  "errors": {
+    "credentials_missing": "Geben Sie die E-Mail-Adresse und das Passwort des Aiper-Kontos ein.",
+    "login_failed": "Aiper-Anmeldung abgelehnt: Prüfen Sie E-Mail-Adresse und Passwort.",
+    "no_account": "Kein Aiper-Konto: Reparieren Sie das Gerät, um sich erneut anzumelden.",
+    "device_not_in_account": "Gerät im Aiper-Konto nicht gefunden.",
+    "experimental_disabled": "Aktivieren Sie „Experimentelle Befehle“ in den Geräteeinstellungen.",
+    "command_rejected": "Das Gerät hat den Befehl abgelehnt.",
+    "command_no_ack": "Keine Antwort vom Gerät (offline?).",
+    "unknown_mode": "Unbekannter Modus."
+  }
+}

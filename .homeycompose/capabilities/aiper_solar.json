@@ -1,0 +1,26 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Solar charging",
+    "fr": "Charge solaire",
+    "de": "Solarladung",
+    "nl": "Zonneladen"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Solar charging on",
+    "fr": "Charge solaire active",
+    "de": "Solarladung an",
+    "nl": "Zonneladen aan"
+  },
+  "insightsTitleFalse": {
+    "en": "Solar charging off",
+    "fr": "Charge solaire inactive",
+    "de": "Solarladung aus",
+    "nl": "Zonneladen uit"
+  },
+  "icon": "/assets/capabilities/solar.svg"
+}

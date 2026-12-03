@@ -1,0 +1,25 @@
+{
+  "states": {
+    "idle": "Au repos",
+    "cleaning": "Nettoyage",
+    "returning": "Retour",
+    "charging": "En charge",
+    "charged": "Chargé",
+    "error": "Erreur / arrêt",
+    "sleeping": "En veille",
+    "unknown": "Inconnu"
+  },
+  "no_warning": "Aucune",
+  "warning_code": "Code",
+  "mode": "Mode",
+  "errors": {
+    "credentials_missing": "Indiquez l’e-mail et le mot de passe du compte Aiper.",
+    "login_failed": "Connexion Aiper refusée : vérifiez l’e-mail et le mot de passe.",
+    "no_account": "Aucun compte Aiper : réparez l’appareil pour vous reconnecter.",
+    "device_not_in_account": "Appareil introuvable sur le compte Aiper.",
+    "experimental_disabled": "Activez « Commandes expérimentales » dans les réglages de l’appareil.",
+    "command_rejected": "L’appareil a refusé la commande.",
+    "command_no_ack": "Pas de réponse de l’appareil (hors ligne ?).",
+    "unknown_mode": "Mode inconnu."
+  }
+}

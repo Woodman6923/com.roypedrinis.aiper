@@ -1,0 +1,38 @@
+{
+  "0.1.5": {
+    "en": "German and Dutch translations, “Aiper” spelling and battery declaration for the Energy tab.",
+    "fr": "Traductions allemande et néerlandaise, écriture « Aiper » et déclaration des batteries pour l’onglet Énergie.",
+    "de": "Deutsche und niederländische Übersetzung, Schreibweise „Aiper“ und Akku-Angabe für den Energie-Tab.",
+    "nl": "Duitse en Nederlandse vertaling, schrijfwijze “Aiper” en batterijgegevens voor het tabblad Energie."
+  },
+  "0.1.4": {
+    "en": "Store listing compliance: tagline, readme, Flow card titles and hints, credits.",
+    "fr": "Mise en conformité pour le store : accroche, présentation, titres et aides des cartes Flow, crédits.",
+    "de": "Anpassung an die Store-Richtlinien: Slogan, Beschreibung, Titel und Hinweise der Flow-Karten, Danksagungen.",
+    "nl": "Aangepast aan de Store-richtlijnen: slogan, beschrijving, titels en tips van Flow-kaarten, vermeldingen."
+  },
+  "0.1.3": {
+    "en": "New Scuba and Surfer device icons.",
+    "fr": "Nouvelles icônes des appareils Scuba et Surfer.",
+    "de": "Neue Gerätesymbole für Scuba und Surfer.",
+    "nl": "Nieuwe apparaatpictogrammen voor Scuba en Surfer."
+  },
+  "0.1.2": {
+    "en": "Larger Aiper logo and new Scuba and Surfer device icons.",
+    "fr": "Logo Aiper agrandi et nouvelles icônes des appareils Scuba et Surfer.",
+    "de": "Größeres Aiper-Logo und neue Gerätesymbole für Scuba und Surfer.",
+    "nl": "Groter Aiper-logo en nieuwe apparaatpictogrammen voor Scuba en Surfer."
+  },
+  "0.1.1": {
+    "en": "Official Aiper logo, app image and product photos for the Scuba S1 Pro and Surfer S1.",
+    "fr": "Logo Aiper, image de l’app et photos produit du Scuba S1 Pro et du Surfer S1.",
+    "de": "Aiper-Logo, App-Bild und Produktfotos für Scuba S1 Pro und Surfer S1.",
+    "nl": "Aiper-logo, app-afbeelding en productfoto’s voor de Scuba S1 Pro en Surfer S1."
+  },
+  "0.1.0": {
+    "en": "First version: Aiper account sign-in, Scuba S1 Pro and Surfer S1 drivers (status, battery, mode, warnings, water temperature, consumables), Flow cards and experimental start/stop.",
+    "fr": "Première version : connexion au compte Aiper, drivers Scuba S1 Pro et Surfer S1 (état, batterie, mode, alertes, température de l’eau, consommables), cartes Flow et lancement/arrêt expérimental.",
+    "de": "Erste Version: Anmeldung mit dem Aiper-Konto, Treiber für Scuba S1 Pro und Surfer S1 (Status, Akku, Modus, Warnungen, Wassertemperatur, Verschleißteile), Flow-Karten und experimentelles Starten/Stoppen.",
+    "nl": "Eerste versie: aanmelden met het Aiper-account, drivers voor Scuba S1 Pro en Surfer S1 (status, batterij, modus, waarschuwingen, watertemperatuur, verbruiksonderdelen), Flow-kaarten en experimenteel starten/stoppen."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Online",
+    "fr": "En ligne",
+    "de": "Online",
+    "nl": "Online"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Came online",
+    "fr": "En ligne",
+    "de": "Ist online gegangen",
+    "nl": "Is online gekomen"
+  },
+  "insightsTitleFalse": {
+    "en": "Went offline",
+    "fr": "Hors ligne",
+    "de": "Ist offline gegangen",
+    "nl": "Is offline gegaan"
+  },
+  "icon": "/assets/capabilities/online.svg"
+}

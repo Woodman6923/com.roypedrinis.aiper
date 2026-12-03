@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Warning",
+    "fr": "Alerte",
+    "de": "Warnung",
+    "nl": "Waarschuwing"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/warning.svg"
+}

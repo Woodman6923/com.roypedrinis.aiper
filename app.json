@@ -1,0 +1,82 @@
+{
+  "id": "com.roypedrinis.aiper",
+  "version": "0.1.5",
+  "compatibility": ">=12.0.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Aiper",
+    "fr": "Aiper",
+    "de": "Aiper",
+    "nl": "Aiper"
+  },
+  "description": {
+    "en": "A spotless pool, without lifting a finger",
+    "fr": "Une piscine impeccable, sans lever le petit doigt",
+    "de": "Ein makelloser Pool, ganz ohne Aufwand",
+    "nl": "Een smetteloos zwembad, zonder een vinger uit te steken"
+  },
+  "category": [
+    "appliances"
+  ],
+  "tags": {
+    "en": [
+      "aiper",
+      "pool",
+      "robot",
+      "skimmer",
+      "scuba",
+      "surfer"
+    ],
+    "fr": [
+      "aiper",
+      "piscine",
+      "robot",
+      "skimmer",
+      "scuba",
+      "surfer"
+    ],
+    "de": [
+      "aiper",
+      "pool",
+      "schwimmbad",
+      "roboter",
+      "skimmer",
+      "scuba",
+      "surfer"
+    ],
+    "nl": [
+      "aiper",
+      "zwembad",
+      "robot",
+      "skimmer",
+      "scuba",
+      "surfer"
+    ]
+  },
+  "permissions": [],
+  "brandColor": "#12A5C4",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Roy Pedrinis",
+    "email": "roypedrinis@me.com"
+  },
+  "support": "mailto:roypedrinis@me.com",
+  "contributors": {
+    "developers": [
+      {
+        "name": "Roy Pedrinis",
+        "email": "roypedrinis@me.com"
+      },
+      {
+        "name": "kmich and contributors (ha-aiper, MIT license): Aiper cloud protocol reference"
+      }
+    ]
+  }
+}

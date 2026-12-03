@@ -1,0 +1,25 @@
+{
+  "states": {
+    "idle": "Inactief",
+    "cleaning": "Reinigen",
+    "returning": "Keert terug",
+    "charging": "Aan het laden",
+    "charged": "Opgeladen",
+    "error": "Fout / gestopt",
+    "sleeping": "Slaapstand",
+    "unknown": "Onbekend"
+  },
+  "no_warning": "Geen",
+  "warning_code": "Code",
+  "mode": "Modus",
+  "errors": {
+    "credentials_missing": "Vul het e-mailadres en wachtwoord van het Aiper-account in.",
+    "login_failed": "Aanmelden bij Aiper geweigerd: controleer het e-mailadres en wachtwoord.",
+    "no_account": "Geen Aiper-account: repareer het apparaat om opnieuw aan te melden.",
+    "device_not_in_account": "Apparaat niet gevonden in het Aiper-account.",
+    "experimental_disabled": "Schakel “Experimentele opdrachten” in bij de apparaatinstellingen.",
+    "command_rejected": "Het apparaat heeft de opdracht geweigerd.",
+    "command_no_ack": "Geen antwoord van het apparaat (offline?).",
+    "unknown_mode": "Onbekende modus."
+  }
+}

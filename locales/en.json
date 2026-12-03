@@ -1,0 +1,25 @@
+{
+  "states": {
+    "idle": "Idle",
+    "cleaning": "Cleaning",
+    "returning": "Returning",
+    "charging": "Charging",
+    "charged": "Charged",
+    "error": "Error / stopped",
+    "sleeping": "Sleeping",
+    "unknown": "Unknown"
+  },
+  "no_warning": "None",
+  "warning_code": "Code",
+  "mode": "Mode",
+  "errors": {
+    "credentials_missing": "Enter the Aiper account e-mail and password.",
+    "login_failed": "Aiper login rejected: check the e-mail and password.",
+    "no_account": "No Aiper account: repair the device to sign in again.",
+    "device_not_in_account": "Device not found on the Aiper account.",
+    "experimental_disabled": "Enable “Experimental commands” in the device settings.",
+    "command_rejected": "The device rejected the command.",
+    "command_no_ack": "No answer from the device (offline?).",
+    "unknown_mode": "Unknown mode."
+  }
+}

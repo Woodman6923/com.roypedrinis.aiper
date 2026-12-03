@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Cleaning mode",
+    "fr": "Mode de nettoyage",
+    "de": "Reinigungsmodus",
+    "nl": "Reinigingsmodus"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/mode.svg"
+}
