@@ -1,6 +1,6 @@
 {
   "name": "com.roypedrinis.aiper",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Unofficial Homey app for Aiper pool robots and skimmers",
   "main": "app.js",
   "scripts": {
@@ -10,5 +10,9 @@
     "mqtt": "^5.10.0"
   },
   "license": "MIT",
-  "private": true
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Woodman6923/com.roypedrinis.aiper.git"
+  }
 }

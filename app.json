@@ -1,6 +1,6 @@
 {
   "id": "com.roypedrinis.aiper",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "compatibility": ">=12.0.0",
   "sdk": 3,
   "platforms": [
@@ -78,5 +78,10 @@
         "name": "kmich and contributors (ha-aiper, MIT license): Aiper cloud protocol reference"
       }
     ]
-  }
+  },
+  "source": "https://github.com/Woodman6923/com.roypedrinis.aiper",
+  "bugs": {
+    "url": "https://github.com/Woodman6923/com.roypedrinis.aiper/issues"
+  },
+  "homepage": "https://github.com/Woodman6923/com.roypedrinis.aiper"
 }

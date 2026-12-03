@@ -1,4 +1,10 @@
 {
+  "0.1.6": {
+    "en": "Links to the source code and issue tracker.",
+    "fr": "Liens vers le code source et le suivi des bugs.",
+    "de": "Links zum Quellcode und zur Fehlermeldung.",
+    "nl": "Links naar de broncode en het melden van fouten."
+  },
   "0.1.5": {
     "en": "German and Dutch translations, “Aiper” spelling and battery declaration for the Energy tab.",
     "fr": "Traductions allemande et néerlandaise, écriture « Aiper » et déclaration des batteries pour l’onglet Énergie.",
