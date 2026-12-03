@@ -1,6 +1,6 @@
 {
   "id": "com.roypedrinis.aiper",
-  "version": "0.1.6",
+  "version": "1.0.0",
   "compatibility": ">=12.0.0",
   "sdk": 3,
   "platforms": [
@@ -83,5 +83,6 @@
   "bugs": {
     "url": "https://github.com/Woodman6923/com.roypedrinis.aiper/issues"
   },
-  "homepage": "https://github.com/Woodman6923/com.roypedrinis.aiper"
+  "homepage": "https://github.com/Woodman6923/com.roypedrinis.aiper",
+  "homeyCommunityTopicId": 163046
 }

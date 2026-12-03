@@ -1,4 +1,10 @@
 {
+  "1.0.0": {
+    "en": "First public release: Aiper Scuba robots and Surfer skimmers, status, battery, warnings, water temperature, consumables and Flow cards, in English, French, German and Dutch.",
+    "fr": "Première version publique : robots Aiper Scuba et skimmers Surfer, état, batterie, alertes, température de l’eau, consommables et cartes Flow, en anglais, français, allemand et néerlandais.",
+    "de": "Erste öffentliche Version: Aiper Scuba-Roboter und Surfer-Skimmer, Status, Akku, Warnungen, Wassertemperatur, Verschleißteile und Flow-Karten, auf Englisch, Französisch, Deutsch und Niederländisch.",
+    "nl": "Eerste publieke versie: Aiper Scuba-robots en Surfer-skimmers, status, batterij, waarschuwingen, watertemperatuur, verbruiksonderdelen en Flow-kaarten, in het Engels, Frans, Duits en Nederlands."
+  },
   "0.1.6": {
     "en": "Links to the source code and issue tracker.",
     "fr": "Liens vers le code source et le suivi des bugs.",
