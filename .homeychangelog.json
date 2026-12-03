@@ -1,4 +1,10 @@
 {
+  "1.1.0": {
+    "en": "New “Cleaning” on/off switch on Scuba and Surfer devices: shows whether cleaning is running and starts or stops it, so other apps (such as PoolWise) can control cleaning. Added automatically to devices already paired.",
+    "fr": "Nouvel interrupteur « Nettoyage » sur les appareils Scuba et Surfer : indique si le nettoyage est en cours et permet de le lancer ou de l’arrêter, pour que d’autres apps (comme PoolWise) puissent piloter le nettoyage. Ajouté automatiquement aux appareils déjà appairés.",
+    "de": "Neuer Schalter „Reinigung“ für Scuba- und Surfer-Geräte: zeigt an, ob die Reinigung läuft, und startet oder stoppt sie, damit andere Apps (wie PoolWise) die Reinigung steuern können. Wird bereits gekoppelten Geräten automatisch hinzugefügt.",
+    "nl": "Nieuwe schakelaar “Reiniging” op Scuba- en Surfer-apparaten: toont of de reiniging bezig is en start of stopt deze, zodat andere apps (zoals PoolWise) de reiniging kunnen bedienen. Wordt automatisch toegevoegd aan al gekoppelde apparaten."
+  },
   "1.0.0": {
     "en": "First public release: Aiper Scuba robots and Surfer skimmers, status, battery, warnings, water temperature, consumables and Flow cards, in English, French, German and Dutch.",
     "fr": "Première version publique : robots Aiper Scuba et skimmers Surfer, état, batterie, alertes, température de l’eau, consommables et cartes Flow, en anglais, français, allemand et néerlandais.",

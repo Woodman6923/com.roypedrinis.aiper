@@ -8,6 +8,7 @@
   "class": "vacuumcleaner",
   "capabilities": [
     "aiper_state",
+    "onoff",
     "measure_battery",
     "alarm_battery",
     "aiper_mode",
@@ -28,6 +29,14 @@
         "fr": "Alerte active",
         "de": "Warnung aktiv",
         "nl": "Waarschuwing actief"
+      }
+    },
+    "onoff": {
+      "title": {
+        "en": "Cleaning",
+        "fr": "Nettoyage",
+        "de": "Reinigung",
+        "nl": "Reiniging"
       }
     }
   },

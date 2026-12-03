@@ -8,6 +8,7 @@
   "class": "other",
   "capabilities": [
     "aiper_state",
+    "onoff",
     "measure_battery",
     "alarm_battery",
     "measure_temperature",
@@ -34,6 +35,14 @@
         "fr": "Température de l’eau",
         "de": "Wassertemperatur",
         "nl": "Watertemperatuur"
+      }
+    },
+    "onoff": {
+      "title": {
+        "en": "Cleaning",
+        "fr": "Nettoyage",
+        "de": "Reinigung",
+        "nl": "Reiniging"
       }
     }
   },

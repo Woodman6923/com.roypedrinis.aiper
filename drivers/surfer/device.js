@@ -10,6 +10,7 @@ class SurferDevice extends AiperDevice {
   get capabilityList() {
     return [
       'aiper_state',
+      'onoff',
       'measure_battery',
       'alarm_battery',
       'measure_temperature',
