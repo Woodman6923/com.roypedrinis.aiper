@@ -1,4 +1,10 @@
 {
+  "1.2.1": {
+    "en": "Shorter app description for the App Store.",
+    "fr": "Présentation de l’app raccourcie pour l’App Store.",
+    "de": "Kürzere App-Beschreibung für den App Store.",
+    "nl": "Kortere app-beschrijving voor de App Store."
+  },
   "1.2.0": {
     "en": "New IrriSense 2 sprinkler driver (experimental): watering status, active zone, progress, water a zone with a dose, stop, and an on/off switch for other apps. The duplicate battery alarm was removed from Scuba and Surfer; the battery level remains.",
     "fr": "Nouveau driver pour l’arroseur IrriSense 2 (expérimental) : état d’arrosage, zone active, progression, arrosage d’une zone avec une dose, arrêt, et interrupteur marche/arrêt pour les autres apps. L’alarme de batterie en double a été retirée du Scuba et du Surfer ; le niveau de batterie reste affiché.",
