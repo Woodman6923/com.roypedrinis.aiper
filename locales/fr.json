@@ -21,5 +21,13 @@
     "command_rejected": "L’appareil a refusé la commande.",
     "command_no_ack": "Pas de réponse de l’appareil (hors ligne ?).",
     "unknown_mode": "Mode inconnu."
+  },
+  "irrisense": {
+    "no_zone": "Aucune",
+    "unknown_zone": "Zone inconnue",
+    "no_zones": "Aucune zone trouvée : créez vos zones dans l’app Aiper, puis actualisez.",
+    "type_area": "Surface",
+    "type_line": "Ligne",
+    "type_point": "Point"
   }
 }

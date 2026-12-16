@@ -12,7 +12,6 @@ class SurferDevice extends AiperDevice {
       'aiper_state',
       'onoff',
       'measure_battery',
-      'alarm_battery',
       'measure_temperature',
       'aiper_solar',
       'alarm_generic',

@@ -1,0 +1,206 @@
+{
+  "triggers": [
+    {
+      "id": "irrisense_watering_started",
+      "title": {
+        "en": "Watering started",
+        "fr": "L’arrosage a démarré",
+        "de": "Die Bewässerung hat begonnen",
+        "nl": "De besproeiing is gestart"
+      },
+      "tokens": [
+        {
+          "name": "zone",
+          "type": "string",
+          "title": {
+            "en": "Zone",
+            "fr": "Zone",
+            "de": "Zone",
+            "nl": "Zone"
+          },
+          "example": {
+            "en": "Lawn",
+            "fr": "Pelouse",
+            "de": "Rasen",
+            "nl": "Gazon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "irrisense_watering_finished",
+      "title": {
+        "en": "Watering finished",
+        "fr": "L’arrosage est terminé",
+        "de": "Die Bewässerung ist beendet",
+        "nl": "De besproeiing is klaar"
+      },
+      "tokens": [
+        {
+          "name": "zone",
+          "type": "string",
+          "title": {
+            "en": "Zone",
+            "fr": "Zone",
+            "de": "Zone",
+            "nl": "Zone"
+          },
+          "example": {
+            "en": "Lawn",
+            "fr": "Pelouse",
+            "de": "Rasen",
+            "nl": "Gazon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "irrisense_went_online",
+      "title": {
+        "en": "Came online",
+        "fr": "Est passé en ligne",
+        "de": "Ist online gegangen",
+        "nl": "Is online gekomen"
+      }
+    },
+    {
+      "id": "irrisense_went_offline",
+      "title": {
+        "en": "Went offline",
+        "fr": "Est passé hors ligne",
+        "de": "Ist offline gegangen",
+        "nl": "Is offline gegaan"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "irrisense_is_watering",
+      "title": {
+        "en": "Is !{{|not}} watering",
+        "fr": "!{{Est|N’est pas}} en train d’arroser",
+        "de": "Bewässert !{{|nicht}}",
+        "nl": "Is !{{|niet}} aan het besproeien"
+      }
+    },
+    {
+      "id": "irrisense_is_online",
+      "title": {
+        "en": "Is !{{|not}} online",
+        "fr": "!{{Est|N’est pas}} en ligne",
+        "de": "Ist !{{|nicht}} online",
+        "nl": "Is !{{|niet}} online"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "irrisense_start_zone",
+      "title": {
+        "en": "Water a zone",
+        "fr": "Arroser une zone",
+        "de": "Eine Zone bewässern",
+        "nl": "Een zone besproeien"
+      },
+      "titleFormatted": {
+        "en": "Water [[zone]] with a [[dose]] dose",
+        "fr": "Arroser [[zone]] avec une dose [[dose]]",
+        "de": "[[zone]] mit Dosis [[dose]] bewässern",
+        "nl": "[[zone]] besproeien met dosis [[dose]]"
+      },
+      "hint": {
+        "en": "Experimental: enable “Experimental commands” in the device settings first. Not yet validated on every model.",
+        "fr": "Expérimental : activez d’abord « Commandes expérimentales » dans les réglages de l’appareil. Pas encore validé sur tous les modèles.",
+        "de": "Experimentell: Aktivieren Sie zuerst „Experimentelle Befehle“ in den Geräteeinstellungen. Noch nicht mit jedem Modell getestet.",
+        "nl": "Experimenteel: schakel eerst “Experimentele opdrachten” in bij de apparaatinstellingen. Nog niet op elk model getest."
+      },
+      "args": [
+        {
+          "type": "autocomplete",
+          "name": "zone",
+          "title": {
+            "en": "Zone",
+            "fr": "Zone",
+            "de": "Zone",
+            "nl": "Zone"
+          },
+          "placeholder": {
+            "en": "Lawn",
+            "fr": "Pelouse",
+            "de": "Rasen",
+            "nl": "Gazon"
+          }
+        },
+        {
+          "type": "dropdown",
+          "name": "dose",
+          "title": {
+            "en": "Dose",
+            "fr": "Dose",
+            "de": "Dosis",
+            "nl": "Dosis"
+          },
+          "values": [
+            {
+              "id": "low",
+              "label": {
+                "en": "Light: 3 mm / 1 min",
+                "fr": "Légère : 3 mm / 1 min",
+                "de": "Leicht: 3 mm / 1 Min.",
+                "nl": "Licht: 3 mm / 1 min"
+              }
+            },
+            {
+              "id": "medium",
+              "label": {
+                "en": "Normal: 6 mm / 5 min",
+                "fr": "Normale : 6 mm / 5 min",
+                "de": "Normal: 6 mm / 5 Min.",
+                "nl": "Normaal: 6 mm / 5 min"
+              }
+            },
+            {
+              "id": "high",
+              "label": {
+                "en": "Heavy: 13 mm / 10 min",
+                "fr": "Forte : 13 mm / 10 min",
+                "de": "Stark: 13 mm / 10 Min.",
+                "nl": "Zwaar: 13 mm / 10 min"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irrisense_stop_watering",
+      "title": {
+        "en": "Stop watering",
+        "fr": "Arrêter l’arrosage",
+        "de": "Bewässerung stoppen",
+        "nl": "Besproeiing stoppen"
+      },
+      "hint": {
+        "en": "Experimental: enable “Experimental commands” in the device settings first. Not yet validated on every model.",
+        "fr": "Expérimental : activez d’abord « Commandes expérimentales » dans les réglages de l’appareil. Pas encore validé sur tous les modèles.",
+        "de": "Experimentell: Aktivieren Sie zuerst „Experimentelle Befehle“ in den Geräteeinstellungen. Noch nicht mit jedem Modell getestet.",
+        "nl": "Experimenteel: schakel eerst “Experimentele opdrachten” in bij de apparaatinstellingen. Nog niet op elk model getest."
+      }
+    },
+    {
+      "id": "irrisense_refresh",
+      "title": {
+        "en": "Refresh from the Aiper cloud",
+        "fr": "Actualiser depuis le cloud Aiper",
+        "de": "Aus der Aiper-Cloud aktualisieren",
+        "nl": "Vernieuwen vanuit de Aiper-cloud"
+      },
+      "hint": {
+        "en": "Reads the latest status and the zone list from the Aiper cloud right away.",
+        "fr": "Relit immédiatement le dernier état et la liste des zones depuis le cloud Aiper.",
+        "de": "Liest sofort den aktuellen Status und die Zonenliste aus der Aiper-Cloud.",
+        "nl": "Leest direct de laatste status en de zonelijst uit de Aiper-cloud."
+      }
+    }
+  ]
+}

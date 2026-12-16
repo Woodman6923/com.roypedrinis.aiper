@@ -2,9 +2,10 @@
 
 const Homey = require('homey');
 const { AiperClient, AiperSessionConflict, AiperAuthError } = require('./lib/AiperClient');
+const { loadZones } = require('./lib/irrisenseZones');
 
 const POLL_MS = 5 * 60 * 1000; // liste des appareils + état « shadow »
-const CONSUMABLES_MS = 6 * 60 * 60 * 1000; // usure brosse / filtre
+const CONSUMABLES_MS = 6 * 60 * 60 * 1000; // usure brosse / filtre, zones d'arrosage
 
 class AiperApp extends Homey.App {
   async onInit() {
@@ -21,6 +22,10 @@ class AiperApp extends Homey.App {
     this.client.on('reported', (sn, reported, ts) => {
       const dev = this.devicesBySn.get(sn);
       if (dev) dev.applyReported(reported, ts).catch((e) => this.error('[aiper] applyReported', e.message));
+    });
+    this.client.on('frame', (sn, cmd, body) => {
+      const dev = this.devicesBySn.get(sn);
+      if (dev && dev.applyFrame) dev.applyFrame(cmd, body).catch((e) => this.error('[aiper] applyFrame', e.message));
     });
     this.client.on('mqtt', (up) => {
       for (const dev of this.devicesBySn.values()) dev.setCloudConnected(up).catch(() => {});
@@ -107,10 +112,20 @@ class AiperApp extends Homey.App {
       } else {
         for (const sn of this.devicesBySn.keys()) await this.client.requestShadow(sn).catch(() => {});
       }
+      // Arroseurs : demande l'état d'arrosage courant
+      if (this.client.isMqttConnected()) {
+        for (const [sn, dev] of this.devicesBySn) {
+          if (dev.isIrrigation) await this.client.publishCommand(sn, 'workInfo', {}).catch(() => {});
+        }
+      }
 
       if (force || Date.now() - this._lastConsumables > CONSUMABLES_MS) {
         this._lastConsumables = Date.now();
         for (const [sn, dev] of this.devicesBySn) {
+          if (dev.isIrrigation) {
+            await this.refreshZones(dev).catch((e) => this.error('[aiper] zones', e.message));
+            continue;
+          }
           if (!dev.hasConsumables) continue;
           const cons = await this.client.getConsumables(sn).catch(() => null);
           if (cons) await dev.applyConsumables(cons).catch((e) => this.error('[aiper] consumables', e.message));
@@ -127,6 +142,19 @@ class AiperApp extends Homey.App {
     } finally {
       this._polling = false;
     }
+  }
+
+  async refreshZones(dev) {
+    const zones = await loadZones(this.client, dev.sn);
+    await dev.setZones(zones);
+    return zones;
+  }
+
+  async irrigationCommand(sn, cmd, body) {
+    if (!this.client.isMqttConnected()) await this.client.connectMqtt();
+    await this.client.publishCommand(sn, cmd, body);
+    // L'arroseur ne renvoie pas d'accusé : on redemande son état peu après
+    this.homey.setTimeout(() => this.client.publishCommand(sn, 'workInfo', {}).catch(() => {}), 4000);
   }
 
   async sendAt(sn, cmd) {

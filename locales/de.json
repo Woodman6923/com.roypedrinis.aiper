@@ -21,5 +21,13 @@
     "command_rejected": "Das Gerät hat den Befehl abgelehnt.",
     "command_no_ack": "Keine Antwort vom Gerät (offline?).",
     "unknown_mode": "Unbekannter Modus."
+  },
+  "irrisense": {
+    "no_zone": "Keine",
+    "unknown_zone": "Unbekannte Zone",
+    "no_zones": "Keine Zone gefunden: Legen Sie Ihre Zonen in der Aiper-App an und aktualisieren Sie dann.",
+    "type_area": "Fläche",
+    "type_line": "Linie",
+    "type_point": "Punkt"
   }
 }

@@ -21,5 +21,13 @@
     "command_rejected": "Het apparaat heeft de opdracht geweigerd.",
     "command_no_ack": "Geen antwoord van het apparaat (offline?).",
     "unknown_mode": "Onbekende modus."
+  },
+  "irrisense": {
+    "no_zone": "Geen",
+    "unknown_zone": "Onbekende zone",
+    "no_zones": "Geen zone gevonden: maak je zones aan in de Aiper-app en vernieuw daarna.",
+    "type_area": "Oppervlak",
+    "type_line": "Lijn",
+    "type_point": "Punt"
   }
 }

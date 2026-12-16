@@ -1,0 +1,223 @@
+{
+  "name": {
+    "en": "IrriSense 2 sprinkler",
+    "fr": "Arroseur IrriSense 2",
+    "de": "IrriSense 2 Bewässerung",
+    "nl": "IrriSense 2 sproeier"
+  },
+  "class": "sprinkler",
+  "capabilities": [
+    "onoff",
+    "aiper_irr_zone",
+    "aiper_irr_progress",
+    "aiper_online",
+    "aiper_wifi_rssi",
+    "aiper_last_seen"
+  ],
+  "capabilitiesOptions": {
+    "onoff": {
+      "title": {
+        "en": "Watering",
+        "fr": "Arrosage",
+        "de": "Bewässerung",
+        "nl": "Besproeiing"
+      }
+    }
+  },
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "cloud"
+  ],
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png",
+    "xlarge": "{{driverAssetsPath}}/images/xlarge.png"
+  },
+  "pair": [
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "title": {
+          "en": "Sign in to your Aiper account",
+          "fr": "Connectez-vous à votre compte Aiper",
+          "de": "Melden Sie sich bei Ihrem Aiper-Konto an",
+          "nl": "Meld je aan bij je Aiper-account"
+        },
+        "usernameLabel": {
+          "en": "E-mail",
+          "fr": "E-mail",
+          "de": "E-Mail",
+          "nl": "E-mail"
+        },
+        "usernamePlaceholder": {
+          "en": "you@example.com",
+          "fr": "vous@exemple.fr",
+          "de": "sie@beispiel.de",
+          "nl": "jij@voorbeeld.nl"
+        },
+        "passwordLabel": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        },
+        "passwordPlaceholder": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        }
+      }
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "repair": [
+    {
+      "id": "login_credentials",
+      "template": "login_credentials",
+      "options": {
+        "title": {
+          "en": "Sign in to your Aiper account",
+          "fr": "Connectez-vous à votre compte Aiper",
+          "de": "Melden Sie sich bei Ihrem Aiper-Konto an",
+          "nl": "Meld je aan bij je Aiper-account"
+        },
+        "usernameLabel": {
+          "en": "E-mail",
+          "fr": "E-mail",
+          "de": "E-Mail",
+          "nl": "E-mail"
+        },
+        "usernamePlaceholder": {
+          "en": "you@example.com",
+          "fr": "vous@exemple.fr",
+          "de": "sie@beispiel.de",
+          "nl": "jij@voorbeeld.nl"
+        },
+        "passwordLabel": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        },
+        "passwordPlaceholder": {
+          "en": "Password",
+          "fr": "Mot de passe",
+          "de": "Passwort",
+          "nl": "Wachtwoord"
+        }
+      }
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Commands",
+        "fr": "Commandes",
+        "de": "Befehle",
+        "nl": "Opdrachten"
+      },
+      "children": [
+        {
+          "id": "experimental",
+          "type": "checkbox",
+          "value": false,
+          "label": {
+            "en": "Enable experimental commands",
+            "fr": "Activer les commandes expérimentales",
+            "de": "Experimentelle Befehle aktivieren",
+            "nl": "Experimentele opdrachten inschakelen"
+          },
+          "hint": {
+            "en": "Start/stop watering through the unofficial Aiper cloud protocol. Not yet validated on this device.",
+            "fr": "Lancer / arrêter l’arrosage via le protocole cloud non officiel d’Aiper. Pas encore validé sur cet appareil.",
+            "de": "Bewässerung über das inoffizielle Aiper-Cloud-Protokoll starten/stoppen. Mit diesem Gerät noch nicht getestet.",
+            "nl": "Besproeiing starten/stoppen via het niet-officiële Aiper-cloudprotocol. Nog niet getest op dit apparaat."
+          }
+        },
+        {
+          "id": "default_dose",
+          "type": "dropdown",
+          "value": "medium",
+          "label": {
+            "en": "Dose for the on/off switch",
+            "fr": "Dose de l’interrupteur marche/arrêt",
+            "de": "Dosis für den Ein/Aus-Schalter",
+            "nl": "Dosis voor de aan/uit-schakelaar"
+          },
+          "hint": {
+            "en": "Used when watering is started with the switch: the last zone watered (or the first zone) gets this dose.",
+            "fr": "Utilisée quand l’arrosage est lancé par l’interrupteur : la dernière zone arrosée (ou la première zone) reçoit cette dose.",
+            "de": "Wird verwendet, wenn die Bewässerung mit dem Schalter gestartet wird: Die zuletzt bewässerte Zone (oder die erste Zone) erhält diese Dosis.",
+            "nl": "Gebruikt als de besproeiing met de schakelaar wordt gestart: de laatst besproeide zone (of de eerste zone) krijgt deze dosis."
+          },
+          "values": [
+            {
+              "id": "low",
+              "label": {
+                "en": "Light: 3 mm / 1 min",
+                "fr": "Légère : 3 mm / 1 min",
+                "de": "Leicht: 3 mm / 1 Min.",
+                "nl": "Licht: 3 mm / 1 min"
+              }
+            },
+            {
+              "id": "medium",
+              "label": {
+                "en": "Normal: 6 mm / 5 min",
+                "fr": "Normale : 6 mm / 5 min",
+                "de": "Normal: 6 mm / 5 Min.",
+                "nl": "Normaal: 6 mm / 5 min"
+              }
+            },
+            {
+              "id": "high",
+              "label": {
+                "en": "Heavy: 13 mm / 10 min",
+                "fr": "Forte : 13 mm / 10 min",
+                "de": "Stark: 13 mm / 10 Min.",
+                "nl": "Zwaar: 13 mm / 10 min"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": {
+        "en": "Information",
+        "fr": "Informations",
+        "de": "Informationen",
+        "nl": "Informatie"
+      },
+      "children": [
+        {
+          "id": "firmware",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Firmware",
+            "fr": "Micrologiciel",
+            "de": "Firmware",
+            "nl": "Firmware"
+          }
+        }
+      ]
+    }
+  ]
+}

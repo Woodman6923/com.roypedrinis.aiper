@@ -1,6 +1,6 @@
 {
   "id": "com.roypedrinis.aiper",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "compatibility": ">=12.0.0",
   "sdk": 3,
   "platforms": [
@@ -13,10 +13,10 @@
     "nl": "Aiper"
   },
   "description": {
-    "en": "A spotless pool, without lifting a finger",
-    "fr": "Une piscine impeccable, sans lever le petit doigt",
-    "de": "Ein makelloser Pool, ganz ohne Aufwand",
-    "nl": "Een smetteloos zwembad, zonder een vinger uit te steken"
+    "en": "A spotless pool and a green garden, without lifting a finger",
+    "fr": "Une piscine impeccable et un jardin vert, sans lever le petit doigt",
+    "de": "Ein makelloser Pool und ein grüner Garten, ganz ohne Aufwand",
+    "nl": "Een smetteloos zwembad en een groene tuin, zonder een vinger uit te steken"
   },
   "category": [
     "appliances"
@@ -28,7 +28,8 @@
       "robot",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ],
     "fr": [
       "aiper",
@@ -36,7 +37,8 @@
       "robot",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ],
     "de": [
       "aiper",
@@ -45,7 +47,8 @@
       "roboter",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ],
     "nl": [
       "aiper",
@@ -53,7 +56,8 @@
       "robot",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ]
   },
   "permissions": [],
@@ -76,6 +80,9 @@
       },
       {
         "name": "kmich and contributors (ha-aiper, MIT license): Aiper cloud protocol reference"
+      },
+      {
+        "name": "Merlz (ha-aiper-irrisense-2, MIT license): IrriSense 2 protocol reference"
       }
     ]
   },

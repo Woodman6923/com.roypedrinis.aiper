@@ -25,7 +25,6 @@ class ScubaDevice extends AiperDevice {
       'aiper_state',
       'onoff',
       'measure_battery',
-      'alarm_battery',
       'aiper_mode',
       'aiper_in_water',
       'alarm_generic',

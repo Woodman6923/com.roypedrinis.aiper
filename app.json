@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "com.roypedrinis.aiper",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "compatibility": ">=12.0.0",
   "sdk": 3,
   "platforms": [
@@ -14,10 +14,10 @@
     "nl": "Aiper"
   },
   "description": {
-    "en": "A spotless pool, without lifting a finger",
-    "fr": "Une piscine impeccable, sans lever le petit doigt",
-    "de": "Ein makelloser Pool, ganz ohne Aufwand",
-    "nl": "Een smetteloos zwembad, zonder een vinger uit te steken"
+    "en": "A spotless pool and a green garden, without lifting a finger",
+    "fr": "Une piscine impeccable et un jardin vert, sans lever le petit doigt",
+    "de": "Ein makelloser Pool und ein grüner Garten, ganz ohne Aufwand",
+    "nl": "Een smetteloos zwembad en een groene tuin, zonder een vinger uit te steken"
   },
   "category": [
     "appliances"
@@ -29,7 +29,8 @@
       "robot",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ],
     "fr": [
       "aiper",
@@ -37,7 +38,8 @@
       "robot",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ],
     "de": [
       "aiper",
@@ -46,7 +48,8 @@
       "roboter",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ],
     "nl": [
       "aiper",
@@ -54,7 +57,8 @@
       "robot",
       "skimmer",
       "scuba",
-      "surfer"
+      "surfer",
+      "irrisense"
     ]
   },
   "permissions": [],
@@ -77,6 +81,9 @@
       },
       {
         "name": "kmich and contributors (ha-aiper, MIT license): Aiper cloud protocol reference"
+      },
+      {
+        "name": "Merlz (ha-aiper-irrisense-2, MIT license): IrriSense 2 protocol reference"
       }
     ]
   },
@@ -88,6 +95,106 @@
   "homeyCommunityTopicId": 163046,
   "flow": {
     "triggers": [
+      {
+        "id": "irrisense_watering_started",
+        "title": {
+          "en": "Watering started",
+          "fr": "L’arrosage a démarré",
+          "de": "Die Bewässerung hat begonnen",
+          "nl": "De besproeiing is gestart"
+        },
+        "tokens": [
+          {
+            "name": "zone",
+            "type": "string",
+            "title": {
+              "en": "Zone",
+              "fr": "Zone",
+              "de": "Zone",
+              "nl": "Zone"
+            },
+            "example": {
+              "en": "Lawn",
+              "fr": "Pelouse",
+              "de": "Rasen",
+              "nl": "Gazon"
+            }
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
+      {
+        "id": "irrisense_watering_finished",
+        "title": {
+          "en": "Watering finished",
+          "fr": "L’arrosage est terminé",
+          "de": "Die Bewässerung ist beendet",
+          "nl": "De besproeiing is klaar"
+        },
+        "tokens": [
+          {
+            "name": "zone",
+            "type": "string",
+            "title": {
+              "en": "Zone",
+              "fr": "Zone",
+              "de": "Zone",
+              "nl": "Zone"
+            },
+            "example": {
+              "en": "Lawn",
+              "fr": "Pelouse",
+              "de": "Rasen",
+              "nl": "Gazon"
+            }
+          }
+        ],
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
+      {
+        "id": "irrisense_went_online",
+        "title": {
+          "en": "Came online",
+          "fr": "Est passé en ligne",
+          "de": "Ist online gegangen",
+          "nl": "Is online gekomen"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
+      {
+        "id": "irrisense_went_offline",
+        "title": {
+          "en": "Went offline",
+          "fr": "Est passé hors ligne",
+          "de": "Ist offline gegangen",
+          "nl": "Is offline gegaan"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
       {
         "id": "scuba_state_changed",
         "title": {
@@ -389,6 +496,38 @@
     ],
     "conditions": [
       {
+        "id": "irrisense_is_watering",
+        "title": {
+          "en": "Is !{{|not}} watering",
+          "fr": "!{{Est|N’est pas}} en train d’arroser",
+          "de": "Bewässert !{{|nicht}}",
+          "nl": "Is !{{|niet}} aan het besproeien"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
+      {
+        "id": "irrisense_is_online",
+        "title": {
+          "en": "Is !{{|not}} online",
+          "fr": "!{{Est|N’est pas}} en ligne",
+          "de": "Ist !{{|nicht}} online",
+          "nl": "Is !{{|niet}} online"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
+      {
         "id": "scuba_is_cleaning",
         "title": {
           "en": "Is !{{|not}} cleaning",
@@ -470,6 +609,133 @@
       }
     ],
     "actions": [
+      {
+        "id": "irrisense_start_zone",
+        "title": {
+          "en": "Water a zone",
+          "fr": "Arroser une zone",
+          "de": "Eine Zone bewässern",
+          "nl": "Een zone besproeien"
+        },
+        "titleFormatted": {
+          "en": "Water [[zone]] with a [[dose]] dose",
+          "fr": "Arroser [[zone]] avec une dose [[dose]]",
+          "de": "[[zone]] mit Dosis [[dose]] bewässern",
+          "nl": "[[zone]] besproeien met dosis [[dose]]"
+        },
+        "hint": {
+          "en": "Experimental: enable “Experimental commands” in the device settings first. Not yet validated on every model.",
+          "fr": "Expérimental : activez d’abord « Commandes expérimentales » dans les réglages de l’appareil. Pas encore validé sur tous les modèles.",
+          "de": "Experimentell: Aktivieren Sie zuerst „Experimentelle Befehle“ in den Geräteeinstellungen. Noch nicht mit jedem Modell getestet.",
+          "nl": "Experimenteel: schakel eerst “Experimentele opdrachten” in bij de apparaatinstellingen. Nog niet op elk model getest."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          },
+          {
+            "type": "autocomplete",
+            "name": "zone",
+            "title": {
+              "en": "Zone",
+              "fr": "Zone",
+              "de": "Zone",
+              "nl": "Zone"
+            },
+            "placeholder": {
+              "en": "Lawn",
+              "fr": "Pelouse",
+              "de": "Rasen",
+              "nl": "Gazon"
+            }
+          },
+          {
+            "type": "dropdown",
+            "name": "dose",
+            "title": {
+              "en": "Dose",
+              "fr": "Dose",
+              "de": "Dosis",
+              "nl": "Dosis"
+            },
+            "values": [
+              {
+                "id": "low",
+                "label": {
+                  "en": "Light: 3 mm / 1 min",
+                  "fr": "Légère : 3 mm / 1 min",
+                  "de": "Leicht: 3 mm / 1 Min.",
+                  "nl": "Licht: 3 mm / 1 min"
+                }
+              },
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Normal: 6 mm / 5 min",
+                  "fr": "Normale : 6 mm / 5 min",
+                  "de": "Normal: 6 mm / 5 Min.",
+                  "nl": "Normaal: 6 mm / 5 min"
+                }
+              },
+              {
+                "id": "high",
+                "label": {
+                  "en": "Heavy: 13 mm / 10 min",
+                  "fr": "Forte : 13 mm / 10 min",
+                  "de": "Stark: 13 mm / 10 Min.",
+                  "nl": "Zwaar: 13 mm / 10 min"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "irrisense_stop_watering",
+        "title": {
+          "en": "Stop watering",
+          "fr": "Arrêter l’arrosage",
+          "de": "Bewässerung stoppen",
+          "nl": "Besproeiing stoppen"
+        },
+        "hint": {
+          "en": "Experimental: enable “Experimental commands” in the device settings first. Not yet validated on every model.",
+          "fr": "Expérimental : activez d’abord « Commandes expérimentales » dans les réglages de l’appareil. Pas encore validé sur tous les modèles.",
+          "de": "Experimentell: Aktivieren Sie zuerst „Experimentelle Befehle“ in den Geräteeinstellungen. Noch nicht mit jedem Modell getestet.",
+          "nl": "Experimenteel: schakel eerst “Experimentele opdrachten” in bij de apparaatinstellingen. Nog niet op elk model getest."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
+      {
+        "id": "irrisense_refresh",
+        "title": {
+          "en": "Refresh from the Aiper cloud",
+          "fr": "Actualiser depuis le cloud Aiper",
+          "de": "Aus der Aiper-Cloud aktualisieren",
+          "nl": "Vernieuwen vanuit de Aiper-cloud"
+        },
+        "hint": {
+          "en": "Reads the latest status and the zone list from the Aiper cloud right away.",
+          "fr": "Relit immédiatement le dernier état et la liste des zones depuis le cloud Aiper.",
+          "de": "Liest sofort den aktuellen Status und die Zonenliste aus der Aiper-Cloud.",
+          "nl": "Leest direct de laatste status en de zonelijst uit de Aiper-cloud."
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=irrisense"
+          }
+        ]
+      },
       {
         "id": "scuba_start_cleaning",
         "title": {
@@ -683,6 +949,230 @@
   "drivers": [
     {
       "name": {
+        "en": "IrriSense 2 sprinkler",
+        "fr": "Arroseur IrriSense 2",
+        "de": "IrriSense 2 Bewässerung",
+        "nl": "IrriSense 2 sproeier"
+      },
+      "class": "sprinkler",
+      "capabilities": [
+        "onoff",
+        "aiper_irr_zone",
+        "aiper_irr_progress",
+        "aiper_online",
+        "aiper_wifi_rssi",
+        "aiper_last_seen"
+      ],
+      "capabilitiesOptions": {
+        "onoff": {
+          "title": {
+            "en": "Watering",
+            "fr": "Arrosage",
+            "de": "Bewässerung",
+            "nl": "Besproeiing"
+          }
+        }
+      },
+      "platforms": [
+        "local"
+      ],
+      "connectivity": [
+        "cloud"
+      ],
+      "images": {
+        "small": "/drivers/irrisense/assets/images/small.png",
+        "large": "/drivers/irrisense/assets/images/large.png",
+        "xlarge": "/drivers/irrisense/assets/images/xlarge.png"
+      },
+      "pair": [
+        {
+          "id": "login_credentials",
+          "template": "login_credentials",
+          "options": {
+            "title": {
+              "en": "Sign in to your Aiper account",
+              "fr": "Connectez-vous à votre compte Aiper",
+              "de": "Melden Sie sich bei Ihrem Aiper-Konto an",
+              "nl": "Meld je aan bij je Aiper-account"
+            },
+            "usernameLabel": {
+              "en": "E-mail",
+              "fr": "E-mail",
+              "de": "E-Mail",
+              "nl": "E-mail"
+            },
+            "usernamePlaceholder": {
+              "en": "you@example.com",
+              "fr": "vous@exemple.fr",
+              "de": "sie@beispiel.de",
+              "nl": "jij@voorbeeld.nl"
+            },
+            "passwordLabel": {
+              "en": "Password",
+              "fr": "Mot de passe",
+              "de": "Passwort",
+              "nl": "Wachtwoord"
+            },
+            "passwordPlaceholder": {
+              "en": "Password",
+              "fr": "Mot de passe",
+              "de": "Passwort",
+              "nl": "Wachtwoord"
+            }
+          }
+        },
+        {
+          "id": "list_devices",
+          "template": "list_devices",
+          "navigation": {
+            "next": "add_devices"
+          }
+        },
+        {
+          "id": "add_devices",
+          "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "login_credentials",
+          "template": "login_credentials",
+          "options": {
+            "title": {
+              "en": "Sign in to your Aiper account",
+              "fr": "Connectez-vous à votre compte Aiper",
+              "de": "Melden Sie sich bei Ihrem Aiper-Konto an",
+              "nl": "Meld je aan bij je Aiper-account"
+            },
+            "usernameLabel": {
+              "en": "E-mail",
+              "fr": "E-mail",
+              "de": "E-Mail",
+              "nl": "E-mail"
+            },
+            "usernamePlaceholder": {
+              "en": "you@example.com",
+              "fr": "vous@exemple.fr",
+              "de": "sie@beispiel.de",
+              "nl": "jij@voorbeeld.nl"
+            },
+            "passwordLabel": {
+              "en": "Password",
+              "fr": "Mot de passe",
+              "de": "Passwort",
+              "nl": "Wachtwoord"
+            },
+            "passwordPlaceholder": {
+              "en": "Password",
+              "fr": "Mot de passe",
+              "de": "Passwort",
+              "nl": "Wachtwoord"
+            }
+          }
+        }
+      ],
+      "settings": [
+        {
+          "type": "group",
+          "label": {
+            "en": "Commands",
+            "fr": "Commandes",
+            "de": "Befehle",
+            "nl": "Opdrachten"
+          },
+          "children": [
+            {
+              "id": "experimental",
+              "type": "checkbox",
+              "value": false,
+              "label": {
+                "en": "Enable experimental commands",
+                "fr": "Activer les commandes expérimentales",
+                "de": "Experimentelle Befehle aktivieren",
+                "nl": "Experimentele opdrachten inschakelen"
+              },
+              "hint": {
+                "en": "Start/stop watering through the unofficial Aiper cloud protocol. Not yet validated on this device.",
+                "fr": "Lancer / arrêter l’arrosage via le protocole cloud non officiel d’Aiper. Pas encore validé sur cet appareil.",
+                "de": "Bewässerung über das inoffizielle Aiper-Cloud-Protokoll starten/stoppen. Mit diesem Gerät noch nicht getestet.",
+                "nl": "Besproeiing starten/stoppen via het niet-officiële Aiper-cloudprotocol. Nog niet getest op dit apparaat."
+              }
+            },
+            {
+              "id": "default_dose",
+              "type": "dropdown",
+              "value": "medium",
+              "label": {
+                "en": "Dose for the on/off switch",
+                "fr": "Dose de l’interrupteur marche/arrêt",
+                "de": "Dosis für den Ein/Aus-Schalter",
+                "nl": "Dosis voor de aan/uit-schakelaar"
+              },
+              "hint": {
+                "en": "Used when watering is started with the switch: the last zone watered (or the first zone) gets this dose.",
+                "fr": "Utilisée quand l’arrosage est lancé par l’interrupteur : la dernière zone arrosée (ou la première zone) reçoit cette dose.",
+                "de": "Wird verwendet, wenn die Bewässerung mit dem Schalter gestartet wird: Die zuletzt bewässerte Zone (oder die erste Zone) erhält diese Dosis.",
+                "nl": "Gebruikt als de besproeiing met de schakelaar wordt gestart: de laatst besproeide zone (of de eerste zone) krijgt deze dosis."
+              },
+              "values": [
+                {
+                  "id": "low",
+                  "label": {
+                    "en": "Light: 3 mm / 1 min",
+                    "fr": "Légère : 3 mm / 1 min",
+                    "de": "Leicht: 3 mm / 1 Min.",
+                    "nl": "Licht: 3 mm / 1 min"
+                  }
+                },
+                {
+                  "id": "medium",
+                  "label": {
+                    "en": "Normal: 6 mm / 5 min",
+                    "fr": "Normale : 6 mm / 5 min",
+                    "de": "Normal: 6 mm / 5 Min.",
+                    "nl": "Normaal: 6 mm / 5 min"
+                  }
+                },
+                {
+                  "id": "high",
+                  "label": {
+                    "en": "Heavy: 13 mm / 10 min",
+                    "fr": "Forte : 13 mm / 10 min",
+                    "de": "Stark: 13 mm / 10 Min.",
+                    "nl": "Zwaar: 13 mm / 10 min"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "label": {
+            "en": "Information",
+            "fr": "Informations",
+            "de": "Informationen",
+            "nl": "Informatie"
+          },
+          "children": [
+            {
+              "id": "firmware",
+              "type": "label",
+              "value": "",
+              "label": {
+                "en": "Firmware",
+                "fr": "Micrologiciel",
+                "de": "Firmware",
+                "nl": "Firmware"
+              }
+            }
+          ]
+        }
+      ],
+      "id": "irrisense"
+    },
+    {
+      "name": {
         "en": "Scuba robot",
         "fr": "Robot Scuba",
         "de": "Scuba-Roboter",
@@ -693,7 +1183,6 @@
         "aiper_state",
         "onoff",
         "measure_battery",
-        "alarm_battery",
         "aiper_mode",
         "aiper_in_water",
         "alarm_generic",
@@ -892,7 +1381,6 @@
         "aiper_state",
         "onoff",
         "measure_battery",
-        "alarm_battery",
         "measure_temperature",
         "aiper_solar",
         "alarm_generic",
@@ -1157,6 +1645,42 @@
         "de": "Aus dem Wasser",
         "nl": "Uit het water"
       },
+      "icon": "/assets/capabilities/water.svg"
+    },
+    "aiper_irr_progress": {
+      "type": "number",
+      "title": {
+        "en": "Watering progress",
+        "fr": "Progression de l’arrosage",
+        "de": "Bewässerungsfortschritt",
+        "nl": "Voortgang besproeiing"
+      },
+      "units": {
+        "en": "%",
+        "fr": "%",
+        "de": "%",
+        "nl": "%"
+      },
+      "decimals": 0,
+      "min": 0,
+      "max": 100,
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "insights": false,
+      "icon": "/assets/capabilities/state.svg"
+    },
+    "aiper_irr_zone": {
+      "type": "string",
+      "title": {
+        "en": "Active zone",
+        "fr": "Zone active",
+        "de": "Aktive Zone",
+        "nl": "Actieve zone"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
       "icon": "/assets/capabilities/water.svg"
     },
     "aiper_last_seen": {

@@ -1,0 +1,23 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Watering progress",
+    "fr": "Progression de l’arrosage",
+    "de": "Bewässerungsfortschritt",
+    "nl": "Voortgang besproeiing"
+  },
+  "units": {
+    "en": "%",
+    "fr": "%",
+    "de": "%",
+    "nl": "%"
+  },
+  "decimals": 0,
+  "min": 0,
+  "max": 100,
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "insights": false,
+  "icon": "/assets/capabilities/state.svg"
+}

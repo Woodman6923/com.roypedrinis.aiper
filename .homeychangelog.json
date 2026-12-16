@@ -1,4 +1,10 @@
 {
+  "1.2.0": {
+    "en": "New IrriSense 2 sprinkler driver (experimental): watering status, active zone, progress, water a zone with a dose, stop, and an on/off switch for other apps. The duplicate battery alarm was removed from Scuba and Surfer; the battery level remains.",
+    "fr": "Nouveau driver pour l’arroseur IrriSense 2 (expérimental) : état d’arrosage, zone active, progression, arrosage d’une zone avec une dose, arrêt, et interrupteur marche/arrêt pour les autres apps. L’alarme de batterie en double a été retirée du Scuba et du Surfer ; le niveau de batterie reste affiché.",
+    "de": "Neuer Treiber für die IrriSense 2 Bewässerung (experimentell): Bewässerungsstatus, aktive Zone, Fortschritt, Zone mit Dosis bewässern, Stopp und ein Ein/Aus-Schalter für andere Apps. Der doppelte Akku-Alarm wurde bei Scuba und Surfer entfernt; der Akkustand bleibt.",
+    "nl": "Nieuwe driver voor de IrriSense 2 sproeier (experimenteel): besproeiingsstatus, actieve zone, voortgang, een zone besproeien met een dosis, stoppen en een aan/uit-schakelaar voor andere apps. Het dubbele batterijalarm is verwijderd bij Scuba en Surfer; het batterijniveau blijft."
+  },
   "1.1.0": {
     "en": "New “Cleaning” on/off switch on Scuba and Surfer devices: shows whether cleaning is running and starts or stops it, so other apps (such as PoolWise) can control cleaning. Added automatically to devices already paired.",
     "fr": "Nouvel interrupteur « Nettoyage » sur les appareils Scuba et Surfer : indique si le nettoyage est en cours et permet de le lancer ou de l’arrêter, pour que d’autres apps (comme PoolWise) puissent piloter le nettoyage. Ajouté automatiquement aux appareils déjà appairés.",

@@ -1,0 +1,13 @@
+{
+  "type": "string",
+  "title": {
+    "en": "Active zone",
+    "fr": "Zone active",
+    "de": "Aktive Zone",
+    "nl": "Actieve zone"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/water.svg"
+}

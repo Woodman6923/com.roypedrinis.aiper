@@ -1,6 +1,7 @@
 'use strict';
 
 const AiperDriver = require('../../lib/AiperDriver');
+const { isIrrisenseSn } = require('../../lib/AiperClient');
 
 class SurferDriver extends AiperDriver {
   get flowPrefix() {
@@ -8,6 +9,7 @@ class SurferDriver extends AiperDriver {
   }
 
   matches(d) {
+    if (isIrrisenseSn(d.sn)) return false;
     return /^surfer/i.test(d.deviceModel || '') || String(d.deviceType) === '1';
   }
 }
